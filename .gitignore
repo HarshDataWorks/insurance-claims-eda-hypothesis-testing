@@ -1,0 +1,21 @@
+# Datasets are not published in this repository (training-course data, not mine to redistribute).
+# Keep your local copies next to the notebook; Git will ignore them.
+*.csv
+*.xlsx
+*.xls
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
